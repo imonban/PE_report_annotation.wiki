@@ -10,3 +10,6 @@ We applied IWE to generate embedding of **chest CT radiology reports** from two 
 * Use pre-trained classification to generate annotation
 
 Generates annotation for PE positive (1 = PE positive) and PE acute (1 = PE acute)
+
+
+Find more detail in - https://www.sciencedirect.com/science/article/pii/S1532046417302575
