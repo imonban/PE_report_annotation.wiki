@@ -12,4 +12,6 @@ We applied IWE to generate embedding of **chest CT radiology reports** from two 
 Generates annotation for PE positive (1 = PE positive) and PE acute (1 = PE acute)
 
 
-Find more detail in - https://www.sciencedirect.com/science/article/pii/S1532046417302575
+Find more detail in - 
+Banerjee, Imon, Matthew C. Chen, Matthew P. Lungren, and Daniel L. Rubin. "Radiology report annotation using intelligent word embeddings: Applied to multi-institutional chest CT cohort." Journal of biomedical informatics 77 (2018): 11-20.
+https://www.sciencedirect.com/science/article/pii/S1532046417302575
